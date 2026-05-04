@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ivan Ichwanovic | CV</title>
+
+<style>
+  :root {
+    --primary:#1f2937;
+    --accent:#3b82f6;
+    --bg:#f9fafb;
+    --card:#ffffff;
+  }
+
+  body {
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background:var(--bg);
+    color:#111;
+  }
+
+  header {
+    background:linear-gradient(135deg,#1f2937,#3b82f6);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    min-height:260px;
+  }
+
+  .profile-img {
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:center;
+    border:4px solid white;
+    display:block;
+    margin:0 auto 15px auto;
+  }
+
+  .container {
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+  }
+
+  .full { grid-column:1/-1; }
+
+  .card {
+    background:var(--card);
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.06);
+  }
+
+  h2 {
+    margin-top:0;
+    color:var(--primary);
+    border-bottom:2px solid #eee;
+    padding-bottom:8px;
+  }
+
+  ul { padding-left:18px; }
+
+  .contact a {
+    display:block;
+    margin:8px 0;
+    padding:10px;
+    border-radius:6px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+  }
+
+  .email { background:#1f2937; }
+  .wa { background:#25D366; }
+  .ig { background:#E1306C; }
+
+  .info {
+    margin-top:10px;
+    font-size:14px;
+    line-height:1.6;
+  }
+
+  footer {
+    text-align:center;
+    padding:15px;
+    background:var(--primary);
+    color:white;
+    margin-top:20px;
+  }
+
+  @media(max-width:768px){
+    .container { grid-template-columns:1fr; }
+    header { padding:30px 15px; }
+    .profile-img { width:120px; height:120px; }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="Ivan.jpeg" alt="Ivan Ichwanovic" class="profile-img">
+  <h1>Ivan Ichwanovic</h1>
+  <p>English Tutor • Translator • Friendly Consultant</p>
+</header>
+
+<div class="container">
+
+<div class="card full">
+  <h2>Professional Summary</h2>
+  <p>
+    English Education student with a focus on speaking, teaching, and translation. Strong ability in fluent communication, pronunciation guidance, and assisting learners in building confidence. Aiming to develop as a professional translator and supportive communication consultant.
+  </p>
+</div>
+
+<div class="card">
+  <h2>Education</h2>
+  <p>
+    <strong>Bachelor of English Education (Ongoing)</strong><br>
+    UIN Siber Syekh Nurjati
+  </p>
+</div>
+
+<div class="card">
+  <h2>Skills</h2>
+  <ul>
+    <li>English Speaking (Fluent)</li>
+    <li>Translation (EN–ID)</li>
+    <li>Lesson Planning</li>
+    <li>Communication & Active Listening</li>
+  </ul>
+</div>
+
+<div class="card full">
+  <h2>Experience</h2>
+
+  <p><strong>Private English Tutor</strong> — Cirebon, Indonesia<br><em>2024 – Present</em></p>
+  <ul>
+    <li>Teach intermediate English speaking</li>
+    <li>Improve pronunciation and confidence</li>
+    <li>Create simple and practical lesson plans</li>
+  </ul>
+
+  <p><strong>Translation Practice (Freelance / Assisted)</strong></p>
+  <ul>
+    <li>Translate EN–ID and ID–EN texts</li>
+    <li>Improve grammar and clarity</li>
+    <li>Use digital tools for accuracy</li>
+  </ul>
+
+  <p><strong>Friendly Communication Consultant</strong></p>
+  <ul>
+    <li>Provide non-judgmental listening space</li>
+    <li>Support through empathetic communication</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Contact</h2>
+  <div class="contact">
+    <a class="email" href="mailto:ikhwanulfattah@gmail.com">Email Me</a>
+    <a class="wa" href="https://wa.me/6288218409285" target="_blank">WhatsApp</a>
+    <a class="ig" href="https://instagram.com/ikhwan101_" target="_blank">Instagram</a>
+  </div>
+  <div class="info">
+    Email: ikhwanulfattah@gmail.com<br>
+    Phone: +62 882-1840-9285<br>
+    Instagram: @ikhwan101_<br>
+    Cirebon, West Java, Indonesia
+  </div>
+</div>
+
+<div class="card">
+  <h2>Future Goals</h2>
+  <p>
+    To become a professional translator and build a trusted communication service that helps people express themselves freely and confidently.
+  </p>
+</div>
+
+</div>
+
+<footer>
+  © 2026 Ivan Ichwanovic
+</footer>
+
+</body>
+</html>
